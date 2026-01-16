@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-green-100 flex justify-center items-center h-screen">
+
+<div class="bg-white p-6 rounded w-96">
+  <h2 class="text-xl font-bold mb-3">Leaf System</h2>
+
+  <input id="name" placeholder="Name" class="border p-2 w-full mb-2">
+  <input id="phone" placeholder="Phone" class="border p-2 w-full mb-2">
+  <button onclick="register()" class="bg-green-600 text-white w-full p-2 mb-3">
+    Register Farmer
+  </button>
+
+  <input id="userId" placeholder="User ID" class="border p-2 w-full mb-2">
+  <input id="password" placeholder="Password" class="border p-2 w-full mb-2">
+  <button onclick="login()" class="bg-blue-600 text-white w-full p-2">
+    Login
+  </button>
+
+  <p class="text-xs mt-2">Admin: admin / admin123</p>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
